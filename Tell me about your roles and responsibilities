@@ -12,3 +12,166 @@ In my previous role, I worked on both Accounts and DevOps tasks.
 In Accounts, I managed daily accounting, bank entries, vendor payments, payroll, and financial records using Tally ERP. 
 In DevOps, I used Git, Docker, Kubernetes, Terraform, AWS, and Linux to manage code, automate deployments, and support cloud infrastructure. 
 I am a quick learner and always ready to learn new technologies.
+
+
+
+Project 1: Three-Tier Web Application Deployment using DevOps Tools
+Project Explanation (English)
+
+Project Name: Three-Tier Web Application Deployment using AWS and DevOps Tools
+
+In this project, I deployed a three-tier web application architecture using DevOps tools and AWS cloud services.
+
+The application is divided into three layers:
+
+Presentation Layer (Frontend)
+This is the user interface where users interact with the application.
+Example: HTML/CSS/React application.
+Application Layer (Backend)
+This handles business logic and API requests.
+Example: Java, Node.js, or Python application.
+Database Layer
+This stores application data.
+Example: MySQL database.
+
+I used AWS EC2 for hosting servers, Linux for server management, Git for source code management, Docker for containerisation, Jenkins for CI/CD automation, and Kubernetes for container orchestration.
+
+मराठी Explanation
+
+या project मध्ये मी AWS आणि DevOps tools वापरून Three-Tier Web Application deploy केली.
+
+Application तीन भागांमध्ये divide केली आहे:
+
+1. Presentation Layer (Frontend)
+हा user ला दिसणारा भाग आहे.
+User application सोबत interact करतो.
+Example: HTML, CSS, React.
+2. Application Layer (Backend)
+हा application चा main logic handle करतो.
+User च्या request process करतो.
+Example: Java, Node.js, Python.
+3. Database Layer
+येथे application चा data store होतो.
+Example: MySQL.
+
+मी:
+
+AWS EC2 वापरून servers तयार केले.
+Linux वापरून server administration केले.
+Git वापरून code manage केला.
+Docker वापरून application container मध्ये package केली.
+Jenkins वापरून CI/CD pipeline तयार केली.
+Kubernetes वापरून containers manage केले.
+Interview Questions - Project 1
+Q1. Explain your project.
+
+Answer:
+
+"My project is based on three-tier web application deployment using DevOps tools. The application consists of frontend, backend, and database layers. I deployed the application on AWS infrastructure. I used Docker for containerization, Jenkins for CI/CD automation, Kubernetes for container management, and Git for version control."
+
+मराठी अर्थ:
+माझा project तीन-tier architecture वर आधारित आहे. यात frontend, backend आणि database layers आहेत. मी AWS वर application deploy केली. Docker ने container तयार केले, Jenkins ने deployment automate केले आणि Kubernetes ने containers manage केले.
+
+Q2. Why did you use Docker?
+
+Answer:
+
+"Docker helps to package an application with all required dependencies into a container. It provides consistency between development and production environments."
+
+मराठी:
+Docker मुळे application आणि त्याच्या dependencies एकाच container मध्ये package होतात. त्यामुळे development आणि production environment मध्ये same behaviour मिळतो.
+
+Q3. What is a Docker container?
+
+Answer:
+
+"A Docker container is a lightweight package that contains an application, libraries, and dependencies required to run the application."
+
+मराठी:
+Docker container म्हणजे application चालण्यासाठी लागणारे code, libraries आणि dependencies असलेले lightweight package आहे.
+
+Q4. Why Kubernetes?
+
+Answer:
+
+"Kubernetes is used for managing and scaling containers. It automatically handles deployment, availability, and container management."
+
+मराठी:
+Kubernetes containers manage करण्यासाठी वापरतो. ते deployment, scaling आणि availability handle करते.
+
+Q5. Explain Jenkins pipeline.
+
+Answer:
+
+"Jenkins pipeline automates the software delivery process. When developers push code to Git, Jenkins automatically builds, tests, creates Docker images, and deploys the application."
+
+मराठी:
+Developer ने Git मध्ये code push केल्यावर Jenkins automatically build, testing, Docker image creation आणि deployment करते.
+
+
+
+Project 2: CI/CD Pipeline Automation using Jenkins, Docker and AWS
+Project Explanation (English)
+
+In this project, I created an automated CI/CD pipeline for application deployment.
+
+The workflow is:
+
+Developer pushes code to GitHub.
+Jenkins detects the code change.
+Jenkins builds the application.
+Docker image is created.
+Image is deployed on AWS server.
+Application becomes available to users.
+मराठी Explanation
+
+या project मध्ये मी application deployment process automate केला.
+
+Flow:
+
+Developer GitHub वर code push करतो.
+Jenkins नवीन changes detect करते.
+Application build होते.
+Docker image तयार होते.
+AWS server वर deployment होते.
+Application user साठी available होते.
+Interview Questions - Project 2
+Q1. What is CI/CD?
+
+Answer:
+
+"CI/CD is a practice that automates the process of building, testing, and deploying applications."
+
+मराठी:
+CI/CD म्हणजे application build, test आणि deploy करण्याची process automate करणे.
+
+Q2. Difference between Continuous Integration and Continuous Deployment?
+
+Answer:
+
+Continuous Integration:
+
+Developers frequently merge code.
+Automated build and testing happens.
+
+Continuous Deployment:
+
+Automatically deploys tested code to production.
+Q3. What is Git?
+
+Answer:
+
+"Git is a distributed version control system used to track and manage source code changes."
+
+मराठी:
+Git हे version control system आहे ज्याने आपण code changes track आणि manage करू शकतो.
+
+Q4. What is Terraform?
+
+Answer:
+
+"Terraform is an Infrastructure as Code tool used to create and manage cloud infrastructure using configuration files."
+
+मराठी:
+Terraform वापरून आपण code द्वारे AWS सारखी infrastructure तयार आणि manage करू शकतो. 
+
