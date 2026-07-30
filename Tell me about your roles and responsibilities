@@ -14,6 +14,20 @@ In DevOps, I used Git, Docker, Kubernetes, Terraform, AWS, and Linux to manage c
 I am a quick learner and always ready to learn new technologies.
 
 
+What is AWS?
+AWS is a cloud computing platform that provides services like computing, storage, networking, 
+databases, and security over the internet.
+
+What is EC2?
+EC2 is a virtual server service used to run applications in the cloud.
+
+What is S3?
+S3 is an object storage service used to store and retrieve files securely.
+
+What is IAM?
+IAM is used to manage users, groups, roles, and permissions in AWS.
+
+
 
 Project 1: Three-Tier Web Application Deployment using DevOps Tools
 Project Explanation (English)
