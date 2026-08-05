@@ -45,7 +45,8 @@ Database Layer
 This stores application data.
 Example: MySQL database.
 
-I used AWS EC2 for hosting servers, Linux for server management, Git for source code management, Docker for containerisation, Jenkins for CI/CD automation, and Kubernetes for container orchestration.
+I used AWS EC2 for hosting servers, Linux for server management, Git for source code management, 
+Docker for containerisation, Jenkins for CI/CD automation, and Kubernetes for container orchestration.
 
 मराठी Explanation
 
@@ -78,19 +79,28 @@ Q1. Explain your project.
 
 Answer:
 
-"My project is based on three-tier web application deployment using DevOps tools. The application consists of frontend, backend, and database layers. I deployed the application on AWS infrastructure. I used Docker for containerization, Jenkins for CI/CD automation, Kubernetes for container management, and Git for version control."
+"My project is based on three-tier web application deployment using DevOps tools. 
+The application consists of frontend, backend, and database layers. 
+I deployed the application on AWS infrastructure. 
+I used Docker for containerization, Jenkins for CI/CD automation, 
+Kubernetes for container management, and Git for version control."
 
 मराठी अर्थ:
-माझा project तीन-tier architecture वर आधारित आहे. यात frontend, backend आणि database layers आहेत. मी AWS वर application deploy केली. Docker ने container तयार केले, Jenkins ने deployment automate केले आणि Kubernetes ने containers manage केले.
+माझा project तीन-tier architecture वर आधारित आहे. 
+यात frontend, backend आणि database layers आहेत. 
+मी AWS वर application deploy केली. Docker ने container तयार केले, Jenkins ने deployment automate केले 
+आणि Kubernetes ने containers manage केले.
 
 Q2. Why did you use Docker?
 
 Answer:
 
-"Docker helps to package an application with all required dependencies into a container. It provides consistency between development and production environments."
+"Docker helps to package an application with all required dependencies into a container. 
+It provides consistency between development and production environments."
 
 मराठी:
-Docker मुळे application आणि त्याच्या dependencies एकाच container मध्ये package होतात. त्यामुळे development आणि production environment मध्ये same behaviour मिळतो.
+Docker मुळे application आणि त्याच्या dependencies एकाच container मध्ये package होतात. 
+त्यामुळे development आणि production environment मध्ये same behaviour मिळतो.
 
 Q3. What is a Docker container?
 
